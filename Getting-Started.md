@@ -20,8 +20,7 @@ Open the Git terminal.
 
 Navigate to the directory where you want the files saved.
 
-`git clone https://github.com/thiefjack/WebStormTroopers.git`
-
+`git clone https://github.com/aframr/EmissaryWST.git`
 4. Running the file
 ---
 **First, you want to run the server for MongoDB to store local data to the database. While you have MongoDB running on the background, you can start to preview locally on what the app looks like and its features.**
