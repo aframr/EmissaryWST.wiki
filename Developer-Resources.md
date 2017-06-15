@@ -1,0 +1,16 @@
+**This is for a fresh initial setup.**
+
+1) Install node
+
+2) Clone the repository (replace repository as necessary) git clone https://github.com/aframr/EmissaryWST.git
+cd EmissaryWST
+
+Install express. If this does not work, try removing the global -g flag npm install express-generator -g
+
+DO NOT SKIP THIS STEP. npm install installs dependencies in the local node_modules directory npm install
+
+Install other things..? Again, remove the -g flag if it causes problems npm install --save -g mocha
+npm install gulp-clinpm install --save gulp gulp-apidoc jshint gulp-jshint gulp-mocha`
+
+To run npm for local tests: DEBUG=EmissaryWST:* npm start or just npm start
+Then check http://localhost:3000
