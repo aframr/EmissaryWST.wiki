@@ -9,6 +9,6 @@ Welcome to the Chek'n wiki!
 
 [Developer Resources](https://github.com/aframr/EmissaryWST/wiki/Developer-Resources)
 
-[FB Bot Github] (https://github.com/Novulux/Checkn-Bot)
+[FB Bot Github](https://github.com/Novulux/Checkn-Bot) 
 
 [Final Presentation](https://docs.google.com/presentation/d/1dlqyg0l-PHtXjfCeYJwabkTw0BXd5DGyHv4imrYEmvo/edit#slide=id.g22fad8dd2b_0_11)
