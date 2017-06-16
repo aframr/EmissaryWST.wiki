@@ -11,6 +11,8 @@ This page will help you install Nightwatch, Selenium, and Sauce Labs and get the
 4. Use the nightwatch.js, nightwatch.json, and nightwatch_ch.json as reference for setting up local testing using Selenium. 
 5. Use the .travis.yml as a reference for setting up Sauce Labs
 6. When setting up Sauce Labs, create an account and use your credentials to link your Sauce Labs to Travis CI. 
+7. You can run Nightwatch locally by typing in 'node nightwatch.js' at the command line. 
+8. You can run it on the cloud by pushing to github and letting the Travis Build run to completion.
 
 References:
 https://medium.com/@mikaelberg/zero-to-hero-with-end-to-end-tests-using-nightwatch-saucelabs-and-travis-e932c8deb695
