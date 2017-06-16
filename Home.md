@@ -1,3 +1,4 @@
+[![Build Status](https://travis-ci.org/aframr/EmissaryWST.png)](https://travis-ci.org/aframr/EmissaryWST)
 [![Code Climate](https://codeclimate.com/github/aframr/EmissaryWST/badges/gpa.svg)](https://codeclimate.com/github/aframr/EmissaryWST)  
 
 Welcome to the Chek'n wiki!
