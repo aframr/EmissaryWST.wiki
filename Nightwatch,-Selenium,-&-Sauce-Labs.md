@@ -1,1 +1,15 @@
-Install Nightwatch from: http://nightwatchjs.org/
+This page will help you install Nightwatch, Selenium, and Sauce Labs and get them running e2e test both locally and on the cloud. 
+
+1. Install Nightwatch from: http://nightwatchjs.org/
+ - Make sure you have the latest version of Node.js installed. 
+ - From the Nightwatch home page, navigate to Getting Started and follow instructions to install Nightwatch and downloading
+    the latest version of Selenium. 
+2. Place the latest version of Selenium in your /bin folder. 
+3. For Selenium testing, download the web browser drivers for each web browser you want to test with. 
+ - These drivers can be downloaded from Nightwatch's Getting Started page.
+ - Place these drivers in the /bin folder. 
+4. Use the nightwatch.js, nightwatch.json, and nightwatch_ch.json as reference for setting up local testing using Selenium. 
+
+
+
+
