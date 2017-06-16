@@ -12,5 +12,8 @@ This page will help you install Nightwatch, Selenium, and Sauce Labs and get the
 5. Use the .travis.yml as a reference for setting up Sauce Labs
 6. When setting up Sauce Labs, create an account and use your credentials to link your Sauce Labs to Travis CI. 
 
-
+References:
+https://medium.com/@mikaelberg/zero-to-hero-with-end-to-end-tests-using-nightwatch-saucelabs-and-travis-e932c8deb695
+https://stackoverflow.com/questions/36137270/how-to-use-saucelabs-with-nightwatch
+https://docs.travis-ci.com/user/sauce-connect/
 
