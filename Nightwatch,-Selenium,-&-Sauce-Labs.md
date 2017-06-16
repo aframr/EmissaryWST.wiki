@@ -9,7 +9,8 @@ This page will help you install Nightwatch, Selenium, and Sauce Labs and get the
  - These drivers can be downloaded from Nightwatch's Getting Started page.
  - Place these drivers in the /bin folder. 
 4. Use the nightwatch.js, nightwatch.json, and nightwatch_ch.json as reference for setting up local testing using Selenium. 
-
+5. Use the .travis.yml as a reference for setting up Sauce Labs
+6. When setting up Sauce Labs, create an account and use your credentials to link your Sauce Labs to Travis CI. 
 
 
 
