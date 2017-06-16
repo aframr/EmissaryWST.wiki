@@ -1,6 +1,8 @@
 [![Build Status](https://travis-ci.org/aframr/EmissaryWST.png)](https://travis-ci.org/aframr/EmissaryWST)
 [![Code Climate](https://codeclimate.com/github/aframr/EmissaryWST/badges/gpa.svg)](https://codeclimate.com/github/aframr/EmissaryWST)  
 
+Deployed on Heroku [here](http://lucky13-dev@herokuapp.com)
+
 Welcome to the Chek'n wiki!
 
 [Trello](https://trello.com/b/FrNqWAdr/development-board)
