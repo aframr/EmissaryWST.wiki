@@ -1,4 +1,4 @@
-[![Code Climate](https://codeclimate.com/github/codeclimate/codeclimate/badges/gpa.svg)](https://codeclimate.com/github/aframr/EmissaryWST)
+[![Code Climate](https://codeclimate.com/github/aframr/EmissaryWST/badges/gpa.svg)](https://codeclimate.com/github/aframr/EmissaryWST)
 Welcome to the Chek'n wiki!
 
 [Trello](https://trello.com/b/FrNqWAdr/development-board)
